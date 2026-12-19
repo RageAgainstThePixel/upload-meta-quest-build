@@ -1,6 +1,6 @@
 {
   "name": "upload-meta-quest-build",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "description": "A GitHub Action for uploading a Meta Quest app to the Meta Quest store.",
   "author": "RageAgainstThePixel",
   "repository": {
@@ -23,21 +23,21 @@
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
     "@actions/io": "^3.0.2",
-    "glob": "^15.0.0",
-    "minimatch": "^11.0.10",
-    "unzip-stream": "^0.3.4"
+    "glob": "^15.0.9",
+    "minimatch": "^11.0.19",
+    "unzip-stream": "^0.3.5"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/unzip-stream": "^0.3.4",
     "esbuild": "^0.28.2",
     "shx": "^0.4.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "build": "npm run clean && npm run bundle",
     "bundle": "tsc --noEmit && node scripts/bundle.cjs",
-    "clean": "npm install && shx rm -rf dist/ out/ node_modules/ && npm ci",
+    "clean": "npm install && npm update && shx rm -rf dist/ out/ node_modules/ && npm ci",
     "typecheck": "tsc --noEmit"
   }
 }
