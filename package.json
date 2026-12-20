@@ -25,7 +25,7 @@
     "@actions/io": "^3.0.2",
     "glob": "^15.0.9",
     "minimatch": "^11.0.19",
-    "unzip-stream": "^0.4.0"
+    "unzip-stream": "0.3.4"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
