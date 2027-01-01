@@ -24,7 +24,7 @@
     "@actions/exec": "^3.0.0",
     "@actions/io": "^3.0.2",
     "glob": "^15.0.9",
-    "minimatch": "^11.0.19",
+    "minimatch": "^11.0.33",
     "unzip-stream": "0.3.4"
   },
   "devDependencies": {
